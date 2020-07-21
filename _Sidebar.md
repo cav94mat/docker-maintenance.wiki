@@ -1,1 +1,2 @@
-🏠 [Home](Home)
+* 🏠 [Home](Home)
+* [Usage/Options](Usage)
