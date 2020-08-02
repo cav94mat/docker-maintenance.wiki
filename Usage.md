@@ -1,6 +1,6 @@
 Options and input stacks must be specified on the command line, or through environment variables:
 ```html
-docker-maintenance [<<options>>] [--] <<stacks>> [... [<<options>>] [--] <<stacks>>]
+docker-maintenance [<<options>>] [--] <<stacks>> ... [<<options>>] [--] <<stacks>>]
 ```
 
 ## General options
