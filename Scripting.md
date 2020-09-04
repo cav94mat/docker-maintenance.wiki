@@ -2,6 +2,9 @@ You can use the `--run-pre`, `--run` and `--run-post` [options](Usage) in order 
 
 Scripts are usually executable text files that in general follow the [template](https://github.com/cav94mat/docker-maintenance/blob/master/scripts/_template.sh). 
 
+## Shebang
+When using the containerized version of `cav94mat/docker-maintenance`, it is advisable to use the `#!/bin/dm-bash` shebang in order to prevent accidentally running the maintenance script outside the scope of a maintenance operation.
+
 ## Command line
 The scripts are invoked with the path of the *docker-compose.yml* stack as the only positional argument, which is also supplied in the `$DM_STACK` variable, as described below.
 
